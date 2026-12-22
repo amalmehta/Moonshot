@@ -29,6 +29,5 @@ flowchart LR
 - [Setup, run and use](docs/INSTRUCTIONS.md)
 - [System design](docs/SYSTEM-DESIGN.md)
 - [What’s where](docs/FILE-STRUCTURE.md)
-- [Project brief](SpaceX.md)
 
 <sub>Not affiliated with, endorsed by, or sponsored by SpaceX. Figures marked “est.” are public estimates.</sub>

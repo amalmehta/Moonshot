@@ -15,7 +15,6 @@ SpaceX/
 ├── validation.html       Every model vs published figure, live
 ├── favicon.svg
 ├── package.json          `npm test` and `npm run serve` (no dependencies)
-├── SpaceX.md             The project brief (with open questions/assumptions and changelog)
 │
 ├── css/style.css         Design tokens (light/dark), layout, components, tag colours
 │
